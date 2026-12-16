@@ -37,8 +37,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd YOUR_PROJECT_DIRECTORY
+git clone https://github.com/latif-jatoi/Notes-API
 ```
 
 Replace the placeholders with your actual repository URL and directory name.
